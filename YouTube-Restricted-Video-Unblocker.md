@@ -1,1 +1,1 @@
-Go onto the video that is restricted and click the bookmarklet. For YouTube Shorts, copy the video id from the URL (e.g. for this video: https://www.youtube.com/shorts/J8-MBiVoi1I the id would be J8-MBiVoi1I), then
+Go onto the video that is restricted and click the bookmarklet. For YouTube Shorts, copy the video id from the end of the URL (e.g. for this video: https://www.youtube.com/shorts/J8-MBiVoi1I the id would be J8-MBiVoi1I), then add it to the end of https://www.youtube.com/watch?v= (e.g. https://www.youtube.com/watch?v=J8-MBiVoi1I)
