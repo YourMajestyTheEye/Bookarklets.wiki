@@ -1,1 +1,1 @@
-Welcome to the Bookarklets wiki!
+Tell me in an Issue if you don't understand a bookmarklet
